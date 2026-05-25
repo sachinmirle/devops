@@ -4,5 +4,6 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("basic git commands fetch");
         System.out.println("next commit");
+        System.out.println("feature branch 1");
     }
 }
